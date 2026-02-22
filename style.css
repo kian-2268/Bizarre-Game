@@ -62,7 +62,7 @@ h1 {
     display: none !important;
 }
 
-/* ===== BUTTONS ===== */
+/*BUTTONS*/
 .bizarre-btn {
     padding: 12px 24px;
     background: #000;
@@ -80,7 +80,7 @@ h1 {
     color: #000;
 }
 
-/* ===== LEVEL 1 - BUTTONS ===== */
+/*LEVEL 1 - BUTTONS*/
 .level1-buttons {
     display: flex;
     justify-content: center;
@@ -118,7 +118,7 @@ h1 {
     75% { transform: translate(50px, 50px); }
 }
 
-/* ===== LEVEL 2 - PUMP ===== */
+/*LEVEL 2 - PUMP*/
 .tank-container {
     text-align: center;
     margin: 20px auto;
@@ -256,7 +256,7 @@ h1 {
     }
 }
 
-/* ===== LEVEL 3 - SEESAW ===== */
+/*LEVEL 3 - SEESAW*/
 .seesaw-container {
     text-align: center;
     padding: 20px;
@@ -321,7 +321,7 @@ h1 {
     color: #000;
 }
 
-/* ===== LEVEL 4 - CAGE ===== */
+/*LEVEL 4 - CAGE*/
 .cage-container {
     text-align: center;
     position: relative;
@@ -361,7 +361,7 @@ h1 {
     font-size: 1.2rem;
 }
 
-/* ===== LEVEL 5 - DOORS ===== */
+/*LEVEL 5 - DOORS*/
 .doors-container {
     display: flex;
     justify-content: center;
@@ -411,7 +411,7 @@ h1 {
     color: #00ff00;
 }
 
-/* ===== FINISH PAGE ===== */
+/*FINISH PAGE*/
 .finish-message {
     font-size: 3rem;
     color: #00ff00;
@@ -467,7 +467,7 @@ h1 {
     color: #000;
 }
 
-/* ===== MENU ===== */
+/*MENU*/
 .menu-container {
     text-align: center;
     padding: 50px;
@@ -519,7 +519,7 @@ h1 {
     font-size: 1.2rem;
 }
 
-/* ===== INTERRUPTION MESSAGES ===== */
+/*INTERRUPTION MESSAGES*/
 .interruption-message {
     position: fixed;
     top: 50%;
@@ -535,7 +535,7 @@ h1 {
     border-radius: 10px;
 }
 
-/* ===== DEBUG INFO ===== */
+/* ===== DEBUG INFO =====
 .debug-info {
     color: #ff00ff;
     background: #111;
@@ -543,10 +543,9 @@ h1 {
     border: 1px solid #ff00ff;
     margin: 20px 0;
     text-align: center;
-    font-size: 1rem;
-}
+    font-size: 1rem;*/
 
-/* ===== RESPONSIVE ===== */
+/*RESPONSIVE*/
 @media (max-width: 768px) {
     h1 {
         font-size: 2rem;

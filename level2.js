@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (enteredWord === targetWord) {
             // Correct!
             clearInterval(decayInterval);
-            showInterruption('✨ CORRECT! Well done! ✨');
+            showInterruption('CORRECT! Well done!');
             
             // Celebration
             water.style.height = '100%';
@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }, 1500);
         } else {
             // Wrong
-            showInterruption('❌ Wrong word! Try again! ❌');
+            showInterruption('Wrong word! Try again!');
             wordInput.value = '';
             wordInput.focus();
         }
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (!wordRevealed) {
                 wordRevealed = true;
                 inputArea.classList.remove('hidden');
-                statusMessage.textContent = '✨ WORD REVEALED! Type it quickly! ✨';
+                statusMessage.textContent = 'WORD REVEALED! Type it quickly!';
                 
                 // Flash effect
                 tank.style.boxShadow = '0 0 50px #00ff00';
@@ -118,19 +118,19 @@ document.addEventListener('DOMContentLoaded', function() {
             if (wordRevealed) {
                 wordRevealed = false;
                 inputArea.classList.add('hidden');
-                statusMessage.textContent = '⬆️ Keep pumping to reveal the word! ⬆️';
+                statusMessage.textContent = '⬆Keep pumping to reveal the word!';
             }
         }
         
         // Update status message based on level
         if (level < 30) {
-            statusMessage.textContent = '👇 Start pumping! 👇';
+            statusMessage.textContent = 'Start pumping!';
         } else if (level < 50) {
-            statusMessage.textContent = '💪 Good! Keep pumping! 💪';
+            statusMessage.textContent = 'Good! Keep pumping!';
         } else if (level < 70) {
-            statusMessage.textContent = '⬆️ Almost there! ⬆️';
+            statusMessage.textContent = '⬆Almost there!⬆';
         } else {
-            statusMessage.textContent = '✨ Type the word! ✨';
+            statusMessage.textContent = 'Type the word!';
         }
     }
     
@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 // Random sinking message
                 if (pumpLevel > 0 && pumpLevel < 70 && Math.random() < 0.2) {
-                    showInterruption('📉 Water is sinking! Pump faster! 📉');
+                    showInterruption('Water is sinking! Pump faster!');
                 }
             }
         }, 200);
@@ -201,13 +201,13 @@ document.addEventListener('DOMContentLoaded', function() {
     // Function to get random interruption message
     function getRandomMessage() {
         const messages = [
-            '💪 Pump! Pump! Pump! 💪',
-            '⬆️ The word is rising! ⬆️',
-            '💧 Water level rising... 💧',
-            '🎮 Keep going! 🎮',
-            '👀 Almost there! 👀',
-            '🔊 Don\'t stop pumping! 🔊',
-            '💫 The word is getting closer! 💫'
+            'Pump! Pump! Pump!',
+            '⬆The word is rising!',
+            'Water level rising...',
+            'Keep going!',
+            'Almost there!',
+            'Don\'t stop pumping!',
+            'The word is getting closer!'
         ];
         return messages[Math.floor(Math.random() * messages.length)];
     }

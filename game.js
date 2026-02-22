@@ -3,7 +3,7 @@ $(document).ready(function() {
     if ($('.menu-container').length) {
         setInterval(function() {
             if (Math.random() < 0.3) {
-                showInterruption('👻 Are you ready to play? 👻');
+                showInterruption('Are you ready to play?');
             }
         }, 4000);
     }

@@ -22,7 +22,7 @@ $(document).ready(function() {
             
             // Try to interrupt
             setTimeout(function() {
-                showInterruption('Nice try! But the button is too fast! 🏃');
+                showInterruption('Nice try! But the button is too fast!');
             }, 2000);
             
             // Click the running button to proceed
@@ -57,10 +57,10 @@ $(document).ready(function() {
     setInterval(function() {
         if (Math.random() < 0.2) {
             const messages = [
-                '👻 Are you sure you clicked the right one?',
-                '🎮 The button is watching you...',
-                '👁️ Left or right?',
-                '💀 So bored you\'re still here?'
+                'Are you sure you clicked the right one?',
+                'The button is watching you...',
+                'Left or right?',
+                'So bored you\'re still here?'
             ];
             showInterruption(messages[Math.floor(Math.random() * messages.length)]);
         }

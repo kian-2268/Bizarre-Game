@@ -6,15 +6,15 @@ $(document).ready(function() {
         
         if (door === correctDoor) {
             // Correct door - victory!
-            showInterruption('✨ YOU CHOSE WISELY! ✨');
+            showInterruption('YOU CHOSE WISELY!');
             setTimeout(function() {
                 window.location.href = 'finish.php';
             }, 1500);
         } else {
             // Wrong door - Rick roll
-            showInterruption('💀 WRONG DOOR! SAY GOODBYE! 💀');
+            showInterruption('WRONG DOOR! SAY GOODBYE!');
             setTimeout(function() {
-                window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+                window.location.href = 'https://www.youtube.com/watch?v=lO9K7VMFo2Y';
             }, 1500);
         }
     });
@@ -34,10 +34,10 @@ $(document).ready(function() {
     setInterval(function() {
         if (Math.random() < 0.3) {
             const messages = [
-                '🚪 One door leads to freedom...',
-                '👁️ Choose carefully...',
-                '💀 The wrong choice has consequences...',
-                '🎮 Is this the right door?'
+                'One door leads to freedom...',
+                'Choose carefully...',
+                'The wrong choice has consequences...',
+                'Is this the right door?'
             ];
             showInterruption(messages[Math.floor(Math.random() * messages.length)]);
         }

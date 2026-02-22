@@ -13,7 +13,7 @@ $_SESSION['level'] = 1;
 </head>
 <body>
     <div class="container">
-        <h1 class="glitch-title">Level 1: The Deceptive Buttons</h1>
+        <h1 class="glitch-title">The Deceptive Buttons</h1>
         <div id="game-container" data-level="1">
             <div class="level-message">Hey! Are you so bored? Try clicking the left button to go to next level and see the end of the game!</div>
             <div class="level1-buttons">
@@ -25,7 +25,7 @@ $_SESSION['level'] = 1;
                 </div>
             </div>
         </div>
-        <div class="level-indicator">Level 1/5</div>
+        <!-- <div class="level-indicator">Level 1/5</div> -->
     </div>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="level1.js"></script>

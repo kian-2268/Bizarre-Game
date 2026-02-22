@@ -19,7 +19,7 @@ function getRandomWord() {
 </head>
 <body>
     <div class="container">
-        <h1 class="glitch-title">Level 3: Balance The Seesaw</h1>
+        <h1 class="glitch-title">Balance The Seesaw</h1>
         <div id="game-container" data-level="3" data-word="<?php echo $_SESSION['target_word']; ?>">
             <div class="level-message">Balance the seesaw to reveal the word!</div>
             <div class="seesaw-container">
@@ -30,7 +30,7 @@ function getRandomWord() {
                 <button id="check-seesaw" class="bizarre-btn">Balance Check</button>
             </div>
         </div>
-        <div class="level-indicator">Level 3/5</div>
+        <!-- <div class="level-indicator">Level 3/5</div> -->
     </div>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="level3.js"></script>

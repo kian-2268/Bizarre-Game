@@ -14,7 +14,7 @@ $_SESSION['correct_door'] = rand(1, 5);
 </head>
 <body>
     <div class="container">
-        <h1 class="glitch-title">Level 5: Choose Your Fate</h1>
+        <h1 class="glitch-title">Choose Your Fate</h1>
         <div id="game-container" data-level="5" data-correct="<?php echo $_SESSION['correct_door']; ?>">
             <div class="level-message">Choose wisely... Only one door leads to freedom!</div>
             <div class="doors-container">
@@ -26,7 +26,7 @@ $_SESSION['correct_door'] = rand(1, 5);
                 <?php endfor; ?>
             </div>
         </div>
-        <div class="level-indicator">Level 5/5</div>
+        <!-- <div class="level-indicator">Level 5/5</div> -->
     </div>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="level5.js"></script>

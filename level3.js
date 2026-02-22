@@ -29,9 +29,9 @@ $(document).ready(function() {
             clearInterval(seesawInterval);
             window.location.href = 'level4.php';
         } else if (word !== targetWord) {
-            showInterruption('WRONG WORD! Balance and type correctly! 🔄');
+            showInterruption('WRONG WORD! Balance and type correctly!');
         } else {
-            showInterruption('NOT BALANCED! Keep it steady! ⚖️');
+            showInterruption('NOT BALANCED! Keep it steady!');
         }
     });
     
@@ -49,7 +49,7 @@ $(document).ready(function() {
     // Random interruptions
     setInterval(function() {
         if (Math.random() < 0.2) {
-            showInterruption('⚖️ KEEP IT BALANCED! ⚖️');
+            showInterruption('KEEP IT BALANCED!');
         }
     }, 3000);
 });

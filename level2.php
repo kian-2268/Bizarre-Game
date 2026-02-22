@@ -14,7 +14,7 @@ $target_word = getRandomWord();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Level 2 - Pump The Word</title>
+    <title>Pump The Word</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
@@ -39,7 +39,7 @@ $target_word = getRandomWord();
             <div class="pump-controls">
                 <input type="range" class="pump-slider" id="pumpSlider" min="0" max="100" value="0">
                 
-                <div class="status-message" id="statusMessage">👇 Start pumping! 👇</div>
+                <div class="status-message" id="statusMessage">Start pumping!</div>
                 
                 <div class="pump-meter">
                     <div class="pump-meter-fill" id="pumpMeterFill"></div>
@@ -52,13 +52,13 @@ $target_word = getRandomWord();
                 <button id="submitBtn" class="bizarre-btn">Submit</button>
             </div>
             
-            <!-- Debug info (remove in production) -->
-            <div class="debug-info">
+            <!-- Debug info -->
+            <!-- <div class="debug-info">
                 Secret word: "<?php echo $target_word; ?>" (for testing)
-            </div>
+            </div> -->
         </div>
         
-        <div class="level-indicator">Level 2/5</div>
+        <!-- <div class="level-indicator">Level 2/5</div> -->
     </div>
     <script src="level2.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>

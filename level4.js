@@ -69,7 +69,7 @@ $(document).ready(function() {
     // Random interruptions
     setInterval(function() {
         if (Math.random() < 0.3 && !captured) {
-            showInterruption('🎯 ALMOST THERE! KEEP TRYING! 🎯');
+            showInterruption('ALMOST THERE! KEEP TRYING!');
         }
     }, 2000);
 });
